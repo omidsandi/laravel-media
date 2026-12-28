@@ -338,7 +338,7 @@ Check `upload_max_filesize`, `post_max_size`, reverse-proxy limits, storage perm
 
 ## For maintainers
 
-Consumers install from Packagist and read this README on either Packagist or GitHub. Maintainers should develop in the GitHub repository, commit the package changes, push them, and create a version tag such as `v1.0.1`. Packagist reads release versions from Git tags. The repository's Packagist GitHub connection is configured to update the package after pushes; verify the package page after publishing a release.
+Consumers install from Packagist and read this README on either Packagist or GitHub. Maintainers should develop in the GitHub repository, commit the package changes, push them, and create a version tag such as `v2.0.1`. Packagist reads release versions from Git tags. The repository's Packagist GitHub connection is configured to update the package after pushes; verify the package page after publishing a release.
 
 Before a release:
 
@@ -346,7 +346,7 @@ Before a release:
 2. Run `composer validate --strict` from the package root.
 3. Review the diff and confirm `composer.json` has the intended package name, PHP/Laravel requirements, and autoload metadata.
 4. Commit and push the release changes to GitHub.
-5. Create and push a semantic version tag, for example `git tag v1.0.1` followed by `git push origin v1.0.1`.
+5. Create and push a semantic version tag, for example `git tag v2.0.1` followed by `git push origin v2.0.1`.
 6. Confirm the version appears on Packagist and install it in a clean Laravel application before announcing it.
 
 For the full maintainer and release checklist, see [CONTRIBUTING.md](CONTRIBUTING.md).

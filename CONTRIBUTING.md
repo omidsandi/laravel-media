@@ -33,7 +33,7 @@ This repository contains the source package published as [`omid.sandi/laravel-me
 
 ## Publish a release
 
-Packagist derives stable versions from Git tags. A pushed tag such as `v1.0.1` publishes that version; changing only the branch does not create a new stable version.
+Packagist derives stable versions from Git tags. A pushed tag such as `v2.0.1` publishes that version; changing only the branch does not create a new stable version. The canonical `Omidsandi\Media` namespace is a breaking change from version 1, so it must ship as version `2.0.0`.
 
 1. Finish and review the source and documentation changes.
 2. From the package root, validate the Composer manifest:
@@ -55,8 +55,8 @@ Packagist derives stable versions from Git tags. A pushed tag such as `v1.0.1` p
 4. Create a semantic version tag after the release commit is on the remote. For a patch release:
 
    ```bash
-   git tag v1.0.1
-   git push origin v1.0.1
+   git tag v2.0.1
+   git push origin v2.0.1
    ```
 
    Use the next appropriate version: patch for compatible fixes, minor for compatible features, and major for breaking public changes. Never move or reuse a published version tag.
@@ -64,7 +64,7 @@ Packagist derives stable versions from Git tags. A pushed tag such as `v1.0.1` p
 5. Confirm the pushed tag points to the intended commit:
 
    ```bash
-   git show --no-patch --decorate v1.0.1
+   git show --no-patch --decorate v2.0.1
    ```
 
 6. Open the package page on Packagist and confirm the version and source reference. The GitHub hook should trigger a crawl automatically. If the version does not appear, use the package's **Update** action in Packagist and inspect its update log.
@@ -72,7 +72,7 @@ Packagist derives stable versions from Git tags. A pushed tag such as `v1.0.1` p
 7. Verify installation from a clean consumer project:
 
    ```bash
-   composer require omid.sandi/laravel-media:1.0.1
+   composer require omid.sandi/laravel-media:2.0.1
    composer show omid.sandi/laravel-media
    ```
 

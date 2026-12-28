@@ -1,6 +1,6 @@
 {
     "name": "omid.sandi/laravel-media",
-    "description": "Media library API for the Omid Vue picker",
+    "description": "Media library API for the Omidsandi Vue picker",
     "type": "library",
     "license": "proprietary",
     "require": {
@@ -9,13 +9,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Omid\\Media\\": "src/"
+            "Omidsandi\\Media\\": "src/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Omid\\Media\\MediaServiceProvider"
+                "Omidsandi\\Media\\MediaServiceProvider"
             ]
         }
     }

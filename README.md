@@ -1,4 +1,4 @@
-# Omid Laravel Media
+# Omidsandi Laravel Media
 
 A Laravel media-library API for storing and organizing public images, video, audio, and documents. It provides uploads, folders, search, metadata updates, bulk moves, and image-crop uploads. The package does not include a browser interface; connect these endpoints to your own admin UI, editor, or media picker.
 
@@ -31,10 +31,18 @@ composer require omid.sandi/laravel-media
 To pin a release explicitly:
 
 ```bash
-composer require omid.sandi/laravel-media:1.0.0
+composer require omid.sandi/laravel-media:2.0.0
 ```
 
-Laravel discovers `Omid\Media\MediaServiceProvider` through the package metadata. No manual provider registration is needed in a standard Laravel 13 application.
+Version 2.0.0 uses the canonical `Omidsandi\Media` PHP namespace. When upgrading from version 1, update application imports and any custom Composer PSR-4 mapping, then rebuild the autoloader:
+
+```bash
+composer dump-autoload
+```
+
+The Composer package name remains `omid.sandi/laravel-media`.
+
+Laravel discovers `Omidsandi\Media\MediaServiceProvider` through the package metadata. No manual provider registration is needed in a standard Laravel 13 application.
 
 Publish the configuration and migration, then run the migration:
 
@@ -290,12 +298,12 @@ Validation failures return Laravel's standard `422` JSON validation response whe
 
 ## Models
 
-The package exposes `Omid\Media\Media` and `Omid\Media\MediaFolder` Eloquent models. `Media` includes `folder()`, the polymorphic `owner()` relationship, `scopeOwnedBy($query, $model)`, `isOwnedBy($model)`, and public URL/path helpers. The upload endpoints in this package do not assign an owner automatically; applications that need ownership should attach it in their own authorized application flow.
+The package exposes `Omidsandi\Media\Media` and `Omidsandi\Media\MediaFolder` Eloquent models. `Media` includes `folder()`, the polymorphic `owner()` relationship, `scopeOwnedBy($query, $model)`, `isOwnedBy($model)`, and public URL/path helpers. The upload endpoints in this package do not assign an owner automatically; applications that need ownership should attach it in their own authorized application flow.
 
 Example:
 
 ```php
-use Omid\Media\Media;
+use Omidsandi\Media\Media;
 
 $media = Media::query()->findOrFail($id);
 $publicUrl = $media->url();

@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use Omid\Media\MediaController;
+use Omidsandi\Media\MediaController;
 
 Route::prefix(config('omid-media.prefix', 'admin/media'))
     ->middleware(config('omid-media.middleware', ['web', 'auth']))

@@ -9,7 +9,7 @@ return new class extends Migration
     public function up(): void
     {
         if (Schema::hasTable('media') || Schema::hasTable('media_folders')) {
-            throw new RuntimeException('Omid Media requires unused media and media_folders table names.');
+            throw new RuntimeException('Omidsandi Media requires unused media and media_folders table names.');
         }
 
         Schema::create('media_folders', function (Blueprint $table) {

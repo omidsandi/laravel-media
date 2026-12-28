@@ -1,6 +1,6 @@
 <?php
 
-namespace Omid\Media;
+namespace Omidsandi\Media;
 
 use Illuminate\Support\ServiceProvider;
 
